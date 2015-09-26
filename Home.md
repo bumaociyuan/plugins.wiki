@@ -1,11 +1,13 @@
-Xcode 
 
-Vim
+[Xcode-Plugins](https://github.com/bumaociyuan/plugins/wiki/Xcode-Plugins)
 
-Chrome
+[Vim-Plugins](https://github.com/bumaociyuan/plugins/wiki/Vim-Plugins)
 
-Safari
+[Chrome-Extensions](https://github.com/bumaociyuan/plugins/wiki/Chrome-Extensions)
 
-Alfred
+[Safari-Extensions](https://github.com/bumaociyuan/plugins/wiki/Safari-Extensions)
 
-Sublime
+
+[Alfred-Workflows](https://github.com/bumaociyuan/plugins/wiki/Alfred-Workflows)
+
+[Sublime-Packages](https://github.com/bumaociyuan/plugins/wiki/Sublime-Packages)
