@@ -1,3 +1,7 @@
+##status bar
+* `spectacle` https://github.com/eczarny/spectacle
+* `flycut` search in appstore app
+
 ##preview
 * `quick-look-plugins` https://github.com/sindresorhus/quick-look-plugins
 
