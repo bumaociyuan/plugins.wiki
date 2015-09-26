@@ -1,13 +1,13 @@
 
 [Xcode-Plugins](./Xcode-Plugins)
 
-[Vim-Plugins](https://github.com/bumaociyuan/plugins/wiki/Vim-Plugins)
+[Vim-Plugins](./Vim-Plugins)
 
-[Chrome-Extensions](https://github.com/bumaociyuan/plugins/wiki/Chrome-Extensions)
+[Chrome-Extensions](./Chrome-Extensions)
 
-[Safari-Extensions](https://github.com/bumaociyuan/plugins/wiki/Safari-Extensions)
+[Safari-Extensions](./Safari-Extensions)
 
 
-[Alfred-Workflows](https://github.com/bumaociyuan/plugins/wiki/Alfred-Workflows)
+[Alfred-Workflows](./Alfred-Workflows)
 
-[Sublime-Packages](https://github.com/bumaociyuan/plugins/wiki/Sublime-Packages)
+[Sublime-Packages](./Sublime-Packages)
