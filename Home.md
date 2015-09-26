@@ -1,5 +1,5 @@
 
-[Xcode-Plugins](https://github.com/bumaociyuan/plugins/wiki/Xcode-Plugins)
+[Xcode-Plugins](/Xcode-Plugins)
 
 [Vim-Plugins](https://github.com/bumaociyuan/plugins/wiki/Vim-Plugins)
 
