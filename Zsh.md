@@ -1,1 +1,1 @@
-[oh-my-zsh theme gallery](http://zshthem.es/)
+[oh-my-zsh theme gallery](http://zshthem.es/all)
