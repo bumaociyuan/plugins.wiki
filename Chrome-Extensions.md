@@ -1,3 +1,4 @@
+* `抓包` chrome://net-internals 
 * `gooreplacer4chrome` https://github.com/jiacai2050/gooreplacer4chrome
 * `remove-google-redirection` https://chrome.google.com/webstore/detail/remove-google-redirection/dnhjklgpiifbofihffldllbcopkinlod/related?hl=en
 * `vimperator` http://www.vimperator.org/vimperator/  
