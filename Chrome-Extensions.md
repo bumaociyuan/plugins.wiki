@@ -14,6 +14,7 @@
 * `Bilibili Helper: Bilibili.com Auxiliary` https://chrome.google.com/webstore/detail/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E5%8A%A9%E6%89%8B%EF%BC%9Abilibilicom-%E7%BB%BC%E5%90%88%E8%BE%85%E5%8A%A9%E6%89%A9%E5%B1%95/kpbnombpnpcffllnianjibmpadjolanh/related?hl=en
 * `Aria2c Integration` https://chrome.google.com/webstore/detail/aria2c-integration/edcakfpjaobkpdfpicldlccdffkhpbfk?hl=en
 * `TabsPlus ` https://chrome.google.com/webstore/detail/tabsplus/nikomkkhhpfoeamojhhgpfkpkdlfhfii
+* `Kifi - Connecting People with Knowledge` https://chrome.google.com/webstore/detail/kifi-connecting-people-wi/fpjooibalklfinmkiodaamcckfbcjhin
 
 ##Tampermonkey
 * `百度云插件+APIKey` https://greasyfork.org/en/scripts/496-%E7%99%BE%E5%BA%A6%E4%BA%91%E6%8F%92%E4%BB%B6-apikey
