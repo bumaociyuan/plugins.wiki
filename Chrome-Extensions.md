@@ -15,6 +15,7 @@
 * `Aria2c Integration` https://chrome.google.com/webstore/detail/aria2c-integration/edcakfpjaobkpdfpicldlccdffkhpbfk?hl=en
 * `TabsPlus ` https://chrome.google.com/webstore/detail/tabsplus/nikomkkhhpfoeamojhhgpfkpkdlfhfii
 * `Kifi - Connecting People with Knowledge` https://chrome.google.com/webstore/detail/kifi-connecting-people-wi/fpjooibalklfinmkiodaamcckfbcjhin
+* `Chrome Remote Desktop` https://chrome.google.com/webstore/detail/chrome-remote-desktop/gbchcmhmhahfdphkhkmpfmihenigjmpp/related?hl=en
 
 ##Tampermonkey
 * `百度云插件+APIKey` https://greasyfork.org/en/scripts/496-%E7%99%BE%E5%BA%A6%E4%BA%91%E6%8F%92%E4%BB%B6-apikey
