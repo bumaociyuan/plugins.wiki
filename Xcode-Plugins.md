@@ -3,3 +3,5 @@ Using [Alcatraz](https://github.com/supermarin/Alcatraz) load [current using.jso
 `https://raw.githubusercontent.com/bumaociyuan/plugins/master/Alcatraz/using.json`
 
 [Offical pakage.json](https://github.com/supermarin/alcatraz-packages/blob/master/packages.json)
+
+[update_xcode_plugins](https://github.com/inket/update_xcode_plugins) No more messing with plugin UUIDs
