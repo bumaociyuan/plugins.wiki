@@ -8,7 +8,6 @@
 [Safari-Extensions](./Safari-Extensions)
 
 
-[Alfred-Workflows](./Alfred-Workflows)
 
 [Sublime-Packages](./Sublime-Packages)
 
