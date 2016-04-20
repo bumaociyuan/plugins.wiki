@@ -1,21 +1,21 @@
 * `抓包` [chrome://net-internals](chrome://net-internals) 
-* `gooreplacer4chrome` https://github.com/jiacai2050/gooreplacer4chrome
+* ~~`gooreplacer4chrome` https://github.com/jiacai2050/gooreplacer4chrome~~
 * `remove-google-redirection` https://chrome.google.com/webstore/detail/remove-google-redirection/dnhjklgpiifbofihffldllbcopkinlod/related?hl=en
 * `vimperator` http://www.vimperator.org/vimperator/  
-* `crxMouse` https://chrome.google.com/webstore/detail/crxmouse-chrome-gestures/jlgkpaicikihijadgifklkbpdajbkhjo
+* ~~`crxMouse` https://chrome.google.com/webstore/detail/crxmouse-chrome-gestures/jlgkpaicikihijadgifklkbpdajbkhjo~~
 * `搜索直达` https://chrome.google.com/webstore/detail/%E6%90%9C%E7%B4%A2%E7%9B%B4%E8%BE%BE/mkpejojlockjoldbdbbgbibeogmemjfk
 * `Remove Google Redirection` https://chrome.google.com/webstore/detail/remove-google-redirection/dnhjklgpiifbofihffldllbcopkinlod
 * `Postman` https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop
 * `GitHub Awesome Autocomplete` https://chrome.google.com/webstore/detail/github-awesome-autocomple/djkfdjpoelphhdclfjhnffmnlnoknfnd/related
-* `Octotree` https://chrome.google.com/webstore/detail/octotree/bkhaagjahfmjljalopjnoealnfndnagc/related
-* `Lovely forks` https://chrome.google.com/webstore/detail/lovely-forks/ialbpcipalajnakfondkflpkagbkdoib
+* ~~`Octotree` https://chrome.google.com/webstore/detail/octotree/bkhaagjahfmjljalopjnoealnfndnagc/related~~
+* ~~`Lovely forks` https://chrome.google.com/webstore/detail/lovely-forks/ialbpcipalajnakfondkflpkagbkdoib~~
 * `Thunder Download Helper - Lite` https://chrome.google.com/webstore/detail/%E8%BF%85%E9%9B%B7-qq%E6%97%8B%E9%A3%8E-%E5%BF%AB%E8%BD%A6%E9%93%BE%E6%8E%A5%E8%87%AA%E5%8A%A8%E8%BD%AC%E6%8D%A2-%E6%9E%81%E7%AE%80%E7%89%88/ijacdiajfhmmglphbglbgjjldcpfkglj/related?hl=en
-* `cookie.txt export` https://chrome.google.com/webstore/detail/cookietxt-export/lopabhfecdfhgogdbojmaicoicjekelh?hl=en
+* ~~`cookie.txt export` https://chrome.google.com/webstore/detail/cookietxt-export/lopabhfecdfhgogdbojmaicoicjekelh?hl=en~~
 * `Bilibili Helper: Bilibili.com Auxiliary` https://chrome.google.com/webstore/detail/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E5%8A%A9%E6%89%8B%EF%BC%9Abilibilicom-%E7%BB%BC%E5%90%88%E8%BE%85%E5%8A%A9%E6%89%A9%E5%B1%95/kpbnombpnpcffllnianjibmpadjolanh/related?hl=en
 * `Aria2c Integration` https://chrome.google.com/webstore/detail/aria2c-integration/edcakfpjaobkpdfpicldlccdffkhpbfk?hl=en
 * `TabsPlus ` https://chrome.google.com/webstore/detail/tabsplus/nikomkkhhpfoeamojhhgpfkpkdlfhfii
 * `Kifi - Connecting People with Knowledge` https://chrome.google.com/webstore/detail/kifi-connecting-people-wi/fpjooibalklfinmkiodaamcckfbcjhin
-* `Chrome Remote Desktop` https://chrome.google.com/webstore/detail/chrome-remote-desktop/gbchcmhmhahfdphkhkmpfmihenigjmpp/related?hl=en
+* ~~`Chrome Remote Desktop` https://chrome.google.com/webstore/detail/chrome-remote-desktop/gbchcmhmhahfdphkhkmpfmihenigjmpp/related?hl=en~~
 
 ##Tampermonkey
 * `百度云插件+APIKey` https://greasyfork.org/en/scripts/496-%E7%99%BE%E5%BA%A6%E4%BA%91%E6%8F%92%E4%BB%B6-apikey
