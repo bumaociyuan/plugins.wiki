@@ -17,6 +17,7 @@
 * `Kifi - Connecting People with Knowledge` https://chrome.google.com/webstore/detail/kifi-connecting-people-wi/fpjooibalklfinmkiodaamcckfbcjhin
 * ~~`Chrome Remote Desktop` https://chrome.google.com/webstore/detail/chrome-remote-desktop/gbchcmhmhahfdphkhkmpfmihenigjmpp/related?hl=en~~
 * `onetab` https://chrome.google.com/webstore/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall?hl=en
+* `Infinity New Tab` https://chrome.google.com/webstore/detail/infinity-new-tab/dbfmnekepjoapopniengjbcpnbljalfg/related?hl=en-US
 
 ##Tampermonkey
 * `百度云插件+APIKey` https://greasyfork.org/en/scripts/496-%E7%99%BE%E5%BA%A6%E4%BA%91%E6%8F%92%E4%BB%B6-apikey
