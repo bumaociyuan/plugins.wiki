@@ -1,3 +1,9 @@
+## UI
+
+`chrome://flags` turn off `Material Design`
+
+
+## Extensions
 * `抓包` [chrome://net-internals](chrome://net-internals) 
 * ~~`gooreplacer4chrome` https://github.com/jiacai2050/gooreplacer4chrome~~
 * `remove-google-redirection` https://chrome.google.com/webstore/detail/remove-google-redirection/dnhjklgpiifbofihffldllbcopkinlod/related?hl=en
