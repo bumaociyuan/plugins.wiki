@@ -1,6 +1,6 @@
 ## UI
 
-`chrome://flags` turn off `Material Design`
+`chrome://flags/#top-chrome-md` turn off `Material Design`
 
 
 ## Extensions
