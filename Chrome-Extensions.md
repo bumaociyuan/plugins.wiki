@@ -33,3 +33,4 @@
 * `Download YouTube Videos as MP4` https://greasyfork.org/en/scripts/1317-download-youtube-videos-as-mp4
 * `vipVideos_skipAd` https://greasyfork.org/en/scripts/8561-vipvideos-skipad
 * `CSDN自动评论` https://greasyfork.org/en/scripts/9982-csdn%E8%87%AA%E5%8A%A8%E8%AF%84%E8%AE%BA
+* `去除知乎跳转` https://greasyfork.org/en/scripts/18625-%E5%8E%BB%E9%99%A4%E7%9F%A5%E4%B9%8E%E8%B7%B3%E8%BD%AC
