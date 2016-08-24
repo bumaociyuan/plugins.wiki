@@ -29,9 +29,12 @@
 * `GitHub Repo Size` https://chrome.google.com/webstore/detail/github-repository-size/apnjnioapinblneaedefcnopcjepgkci
 
 ##Tampermonkey
-* `百度云插件+APIKey` https://greasyfork.org/en/scripts/496-%E7%99%BE%E5%BA%A6%E4%BA%91%E6%8F%92%E4%BB%B6-apikey
+* `Add the "Explore" button to GitHub` https://greasyfork.org/en/scripts/10586-add-the-explore-button-to-github
+* `CSDN自动评论` https://greasyfork.org/en/scripts/9982-csdn%E8%87%AA%E5%8A%A8%E8%AF%84%E8%AE%BA
 * `Download YouTube Videos as MP4` https://greasyfork.org/en/scripts/1317-download-youtube-videos-as-mp4
 * `vipVideos_skipAd` https://greasyfork.org/en/scripts/8561-vipvideos-skipad
-* `CSDN自动评论` https://greasyfork.org/en/scripts/9982-csdn%E8%87%AA%E5%8A%A8%E8%AF%84%E8%AE%BA
+* `去除百度搜索跳转链接` https://greasyfork.org/scripts/11915-remove-the-jump-link-in-baidu/code/remove%20the%20jump%20link%20in%20BAIDU.user.js
 * `去除知乎跳转` https://greasyfork.org/en/scripts/18625-%E5%8E%BB%E9%99%A4%E7%9F%A5%E4%B9%8E%E8%B7%B3%E8%BD%AC
-* `Add the "Explore" button to GitHub` https://greasyfork.org/en/scripts/10586-add-the-explore-button-to-github
+* `百度云插件+APIKey` https://greasyfork.org/en/scripts/496-%E7%99%BE%E5%BA%A6%E4%BA%91%E6%8F%92%E4%BB%B6-apikey
+* `百度网盘助手•改` https://greasyfork.org/scripts/17083-%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98%E5%8A%A9%E6%89%8B-%E6%94%B9/code/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98%E5%8A%A9%E6%89%8B%E2%80%A2%E6%94%B9.user.js
+* `购物党比价工具` https://greasyfork.org/en/scripts/18625-%E5%8E%BB%E9%99%A4%E7%9F%A5%E4%B9%8E%E8%B7%B3%E8%BD%AC
